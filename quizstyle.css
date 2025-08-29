@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    background-color: rgb(153, 153, 220);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    padding: 10px; /* Added padding for smaller screens */
+}
+
+/* Start button container */
+#start-btn-div {
+    width: 100%; /* Changed to 100% for better responsiveness */
+    max-width: 500px;
+    background-color: white;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#start-btn {
+    font-size: 18px;
+    padding: 10px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: rgb(193, 46, 46);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    width: 100%; /* Full width for the button */
+}
+
+#start-btn:hover {
+    background-color: grey;
+}
+
+/* Main quiz container */
+#main-container {
+    background: white;
+    width: 100%; /* Changed to 100% for better responsiveness */
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.quiz-text {
+    border-bottom: 1px solid black;
+    font-size: 1.5rem;
+    margin-bottom: 20px; /* Added margin for spacing */
+}
+
+.option {
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    margin-block: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex; /* Flexbox for better alignment */
+    align-items: center; /* Center align items */
+}
+
+.option input {
+    margin-right: 10px;
+}
+
+#next-btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+    width: 100%; /* Full width for the button */
+}
+
+/* Result Container */
+#result-container {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    width: 100%; /* Changed to 100% for better responsiveness */
+    max-width: 300px;
+    margin: 20px auto;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#restart-btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+    width: 100%; /* Full width for the button */
+}
+
+#restart-btn:hover {
+    background-color: grey;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    #main-container, #start-btn-div, #result-container {
+        width: 95%; /* Adjusted for smaller screens */
+        padding: 15px; /* Reduced padding for smaller screens */
+    }
+
+    .quiz-text {
+        font-size: 1.2rem; /* Slightly smaller font size */
+    }
+
+    .option {
+        font-size: 0.9rem; /* Slightly smaller font size */
+    }
+
+    #next-btn, #restart-btn {
+        font-size: 0.9rem; /* Slightly smaller font size */
+        padding: 8px 16px; /* Adjusted padding */
+    }
+}

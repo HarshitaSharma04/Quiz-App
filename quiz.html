@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz app</title>
+    <link rel="stylesheet" href="quizstyle.css">
+</head>
+<body>
+
+    <div id="start-btn-div">
+        <h2 class="wlcm-txt">welcome to the quiz!</h2>
+        <div class="btn-div" style="text-align: center;">
+        <button id="start-btn" onclick="startQuiz()">Start Quiz</button>
+        </div>
+    </div>
+
+    <div id="main-container" style="display:none;">
+        <h1 class="quiz-text">Quiz</h1>
+        <div id="question-container">
+                <h1 id="ques-text" style="font-size: 15px;">question goes here</h1>
+                <div class="option">
+                    <input type="radio" name="answer" id="option1">
+                    <label for="option1">Option 1</label> 
+                </div>
+                <div class="option">
+                    <input type="radio" name="answer" id="option2">
+                    <label for="option2">Option 2</label>
+                </div>
+                <div class="option">
+                    <input type="radio" name="answer" id="option3">
+                    <label for="option3">Option 3</label>
+                </div>
+                <div class="option">
+                    <input type="radio" name="answer" id="option4">
+                    <label for="option4">Option 4</label>
+                </div>
+        </div>
+        <button id="next-btn">next</button>
+    </div>
+
+    <div id="result-container" style="display:none;">
+        <h2 class="score">Your Score : <span id="finalScore"></span></h2>
+        <button id="restart-btn" onclick="reset()">Restart Quiz</button>
+    </div>
+
+    <script src="startquiz.js"></script>
+</body>
+</html>
